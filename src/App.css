@@ -1,0 +1,40 @@
+/* Additional component-specific styles */
+.voice-button.listening {
+  background: #4caf50 !important;
+  animation: pulse 1.5s infinite;
+}
+
+.voice-button:disabled {
+  background: #ccc !important;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.voice-button:disabled:not(.listening) {
+  background: #ff9800 !important;
+  color: white;
+}
+
+.submit-button:disabled {
+  background: #ccc !important;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.answer-content {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+/* Voice typing indicator */
+.voice-button.listening::after {
+  content: '🔴';
+  margin-left: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0.3; }
+}

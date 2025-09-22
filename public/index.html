@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="AI-powered aptitude test assistant using Ollama Mistral"
+    />
+    <title>Aptitude Test AI Assistant</title>
+    <script>
+      // Prevent browser extension errors from crashing the app
+      window.addEventListener('error', function(e) {
+        if (e.message && (
+          e.message.includes('ethereum') ||
+          e.message.includes('translateDisabled') ||
+          e.message.includes('Script error')
+        )) {
+          e.preventDefault();
+          console.warn('Browser extension error suppressed:', e.message);
+        }
+      });
+      
+      // Prevent unhandled promise rejections from extensions
+      window.addEventListener('unhandledrejection', function(e) {
+        if (e.reason && (
+          e.reason.toString().includes('ethereum') ||
+          e.reason.toString().includes('translateDisabled')
+        )) {
+          e.preventDefault();
+          console.warn('Browser extension promise rejection suppressed:', e.reason);
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
