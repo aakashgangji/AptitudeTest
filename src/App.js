@@ -56,6 +56,7 @@ function App() {
   const [recognition, setRecognition] = useState(null);
   const [apiStatus, setApiStatus] = useState('checking');
   const [voiceInitError, setVoiceInitError] = useState(false);
+  const [isDarkTheme, setIsDarkTheme] = useState(true);
 
   useEffect(() => {
     // Add global error handling for browser extensions
@@ -347,11 +348,24 @@ function App() {
     setError('');
   };
 
+  const toggleTheme = () => {
+    setIsDarkTheme(!isDarkTheme);
+  };
+
   return (
-    <div className="app">
+    <div className={`app ${isDarkTheme ? 'dark-theme' : 'light-theme'}`}>
       <div className="container">
         <div className="header">
-          <h1>🧠 Aptitude Test AI Assistant</h1>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px' }}>
+            <h1>🧠 Aptitude Test AI Assistant</h1>
+            <button
+              onClick={toggleTheme}
+              className="theme-toggle"
+              title={isDarkTheme ? 'Switch to light theme' : 'Switch to dark theme'}
+            >
+              {isDarkTheme ? '☀️' : '🌙'}
+            </button>
+          </div>
           <p>Ask any aptitude test question and get AI-powered solutions</p>
           <div style={{ marginTop: '10px' }}>
             <span className={`status-indicator status-${apiStatus}`}></span>

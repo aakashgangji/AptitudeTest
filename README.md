@@ -79,7 +79,7 @@ For voice typing on mobile devices, HTTPS is required:
    - Local: `https://localhost:3000`
    - Network: `https://[YOUR_IP]:3000`
 
-**⚠️ SECURITY NOTE:** SSL certificates are for local development only and are not committed to git for security reasons.
+**SECURITY NOTE:** SSL certificates are for local development only and are not committed to git for security reasons.
 
 ## Troubleshooting
 

@@ -10,8 +10,237 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #ffffff;
   min-height: 100vh;
+  transition: background-color 0.3s ease;
+}
+
+/* Dark Theme */
+.dark-theme {
+  background: #000000;
+}
+
+.dark-theme .container {
+  background: #1a1a1a;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.dark-theme .header h1,
+.dark-theme .header p {
+  color: #ffffff;
+}
+
+.dark-theme .question-input {
+  background: #2a2a2a;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.dark-theme .question-input:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+.dark-theme .voice-button {
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #ffffff;
+}
+
+.dark-theme .voice-button:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dark-theme .voice-button:disabled {
+  background: #666666;
+  color: #ffffff;
+}
+
+.dark-theme .submit-button {
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #ffffff;
+}
+
+.dark-theme .submit-button:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dark-theme .submit-button:disabled {
+  background: #666666;
+  color: #ffffff;
+}
+
+.dark-theme .answer-content {
+  background: #2a2a2a;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.dark-theme .answer-header {
+  color: #ffffff;
+}
+
+.dark-theme .loading {
+  color: #ffffff;
+}
+
+.dark-theme .spinner {
+  border-top: 2px solid #ffffff;
+}
+
+.dark-theme .error {
+  background: #2a2a2a;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.dark-theme .status-healthy {
+  background: #ffffff;
+}
+
+.dark-theme .status-unhealthy {
+  background: #666666;
+}
+
+/* Light Theme */
+.light-theme {
+  background: #ffffff;
+}
+
+.light-theme .container {
+  background: #ffffff;
+  border: 2px solid #000000;
+  color: #000000;
+}
+
+.light-theme .header h1,
+.light-theme .header p {
+  color: #000000;
+}
+
+.light-theme .question-input {
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+}
+
+.light-theme .question-input:focus {
+  border-color: #000000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+.light-theme .voice-button {
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+}
+
+.light-theme .voice-button:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.light-theme .voice-button:disabled {
+  background: #666666;
+  color: #ffffff;
+}
+
+.light-theme .submit-button {
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+}
+
+.light-theme .submit-button:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.light-theme .submit-button:disabled {
+  background: #666666;
+  color: #ffffff;
+}
+
+.light-theme .answer-content {
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+}
+
+.light-theme .answer-header {
+  color: #000000;
+}
+
+.light-theme .loading {
+  color: #000000;
+}
+
+.light-theme .spinner {
+  border-top: 2px solid #000000;
+}
+
+.light-theme .error {
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+}
+
+.light-theme .status-healthy {
+  background: #000000;
+}
+
+.light-theme .status-unhealthy {
+  background: #666666;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 40px;
+}
+
+.theme-toggle:hover {
+  background: #ffffff;
+  color: #000000;
+  transform: scale(1.05);
+}
+
+.dark-theme .theme-toggle {
+  background: #ffffff;
+  color: #000000;
+  border: 2px solid #ffffff;
+}
+
+.dark-theme .theme-toggle:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.light-theme .theme-toggle {
+  background: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+}
+
+.light-theme .theme-toggle:hover {
+  background: #ffffff;
+  color: #000000;
 }
 
 code {
@@ -31,11 +260,12 @@ code {
 .container {
   background: white;
   border-radius: 20px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
   padding: 40px;
   max-width: 800px;
   width: 100%;
   margin: 20px;
+  border: 2px solid #000000;
 }
 
 .header {
@@ -44,17 +274,13 @@ code {
 }
 
 .header h1 {
-  color: #333;
+  color: #000000;
   font-size: 2.5rem;
   margin-bottom: 10px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
 }
 
 .header p {
-  color: #666;
+  color: #000000;
   font-size: 1.1rem;
 }
 
@@ -66,7 +292,7 @@ code {
   width: 100%;
   min-height: 120px;
   padding: 15px;
-  border: 2px solid #e1e5e9;
+  border: 2px solid #000000;
   border-radius: 10px;
   font-size: 16px;
   resize: vertical;
@@ -76,8 +302,8 @@ code {
 
 .question-input:focus {
   outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  border-color: #000000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.2);
 }
 
 .controls {
@@ -88,9 +314,9 @@ code {
 }
 
 .voice-button {
-  background: #ff6b6b;
+  background: #000000;
   color: white;
-  border: none;
+  border: 2px solid #000000;
   padding: 12px 20px;
   border-radius: 8px;
   cursor: pointer;
@@ -103,18 +329,20 @@ code {
 }
 
 .voice-button:hover {
-  background: #ff5252;
+  background: #ffffff;
+  color: #000000;
   transform: translateY(-2px);
 }
 
 .voice-button:disabled {
-  background: #ccc;
+  background: #666666;
+  color: #ffffff;
   cursor: not-allowed;
   transform: none;
 }
 
 .voice-button.listening {
-  background: #4caf50;
+  background: #000000;
   animation: pulse 1.5s infinite;
 }
 
@@ -125,9 +353,9 @@ code {
 }
 
 .submit-button {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #000000;
   color: white;
-  border: none;
+  border: 2px solid #000000;
   padding: 12px 30px;
   border-radius: 8px;
   cursor: pointer;
@@ -138,12 +366,15 @@ code {
 }
 
 .submit-button:hover {
+  background: #ffffff;
+  color: #000000;
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
 }
 
 .submit-button:disabled {
-  background: #ccc;
+  background: #666666;
+  color: #ffffff;
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
@@ -154,7 +385,7 @@ code {
 }
 
 .answer-header {
-  color: #333;
+  color: #000000;
   font-size: 1.3rem;
   margin-bottom: 15px;
   display: flex;
@@ -163,21 +394,21 @@ code {
 }
 
 .answer-content {
-  background: #f8f9fa;
-  border: 1px solid #e1e5e9;
+  background: #ffffff;
+  border: 2px solid #000000;
   border-radius: 10px;
   padding: 20px;
   white-space: pre-wrap;
   line-height: 1.6;
   font-size: 16px;
-  color: #333;
+  color: #000000;
 }
 
 .loading {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #667eea;
+  color: #000000;
   font-weight: 500;
 }
 
@@ -185,7 +416,7 @@ code {
   width: 20px;
   height: 20px;
   border: 2px solid #f3f3f3;
-  border-top: 2px solid #667eea;
+  border-top: 2px solid #000000;
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }
@@ -196,9 +427,9 @@ code {
 }
 
 .error {
-  background: #ffebee;
-  border: 1px solid #ffcdd2;
-  color: #c62828;
+  background: #ffffff;
+  border: 2px solid #000000;
+  color: #000000;
   padding: 15px;
   border-radius: 8px;
   margin-top: 15px;
@@ -213,11 +444,11 @@ code {
 }
 
 .status-healthy {
-  background: #4caf50;
+  background: #000000;
 }
 
 .status-unhealthy {
-  background: #f44336;
+  background: #666666;
 }
 
 @media (max-width: 768px) {

@@ -1,22 +1,22 @@
 /* Additional component-specific styles */
 .voice-button.listening {
-  background: #4caf50 !important;
+  background: #000000 !important;
   animation: pulse 1.5s infinite;
 }
 
 .voice-button:disabled {
-  background: #ccc !important;
+  background: #666666 !important;
   cursor: not-allowed;
   transform: none;
 }
 
 .voice-button:disabled:not(.listening) {
-  background: #ff9800 !important;
+  background: #666666 !important;
   color: white;
 }
 
 .submit-button:disabled {
-  background: #ccc !important;
+  background: #666666 !important;
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
