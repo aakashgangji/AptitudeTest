@@ -60,6 +60,27 @@ For mobile access, use your network IP:
 
 Find your IP: `ifconfig | grep "inet " | grep -v 127.0.0.1`
 
+## HTTPS Setup (Optional)
+
+For voice typing on mobile devices, HTTPS is required:
+
+1. **Generate SSL certificates:**
+   ```bash
+   chmod +x generate_certs.sh
+   ./generate_certs.sh
+   ```
+
+2. **Start frontend with HTTPS:**
+   ```bash
+   npm start
+   ```
+
+3. **Access via HTTPS:**
+   - Local: `https://localhost:3000`
+   - Network: `https://[YOUR_IP]:3000`
+
+**⚠️ SECURITY NOTE:** SSL certificates are for local development only and are not committed to git for security reasons.
+
 ## Troubleshooting
 
 - **Backend not responding**: Check `ollama list` and restart backend
